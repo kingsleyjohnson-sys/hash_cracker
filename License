@@ -1,0 +1,10 @@
+
+---
+
+# 4) Run it locally (test)
+Open the folder in VS Code, open the integrated terminal, then run:
+
+```bash
+# example: cracking md5("hello")
+python hash_cracker.py --hash 5d41402abc4b2a76b9719d911017c592 --alg md5 --wordlist small-wordlist.txt
+

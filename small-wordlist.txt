@@ -1,0 +1,10 @@
+password
+123456
+hello
+password1
+admin
+letmein
+qwerty
+welcome
+test123
+secret
